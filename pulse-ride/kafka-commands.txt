@@ -1,0 +1,6 @@
+./kafka-topics.sh --bootstrap-server localhost:9092 --create --topic ride-requests --partitions 1 --replication-factor 1
+
+./kafka-topics.sh --bootstrap-server localhost:9092 --describe --topic ride-requests
+
+Topic: ride-requests	TopicId: XLCcz2HLQVKtcRfU-7ndcA	PartitionCount: 1	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: ride-requests	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr:
